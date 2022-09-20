@@ -115,3 +115,43 @@ In the 2020 LoResMT workshop (https://aclanthology.org/2020.loresmt-1.0/), publi
 The LoResMT workshop is an annual event starting in 2018. 
 
 Given the interest in these topics, this project aims to organize a shared task and a workshop on machine translation for languages with few resources: Asturian, Aragonese and Aranese. This workshop will be allocated in LoResMT or in some other conference on Machine Translation. More details about this are given in section 5. Scientific -technic impact.
+
+## Bibliography
+
+Artetxe, Mikel; Labaka, Gorka; Agirre, Eneko (2018) Unsupervised Statistical Machine Translation. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing. pp. 3632- 3642 
+
+Artetxe, Mikel; Labaka, Gorka; Agirre, Eneko (2019) An Effective Approach to Unsupervised Machine Translation. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics. pp. 194-203
+
+Castilho, Sheila , Moorkens, Joss, Gaspari, Federico, Sennrich, Rico, Sosoni, Vilelmini, Georgakopoulou, Panayota, Lohar, Pintu, Way, Andy , Miceli Barone, Antonio Valerio and Gialama, Maria (2017) A comparative quality evaluation of PBSMT and NMT using professional translators. In: MT Summit XVI, 18-22 Sept 2017, Nagoya, Japan.
+
+Caswell, Isaac; Chelba, Ciprian; Grangier, David. (2019) Tagged Back-Translation. In: Proceedings of the Fourth Conference on Machine Translation (Volume 1: Research Papers).. p. 53-63.
+
+Cheng Yong; Wang, Wei, Jiang, Lu; Macherey, Wolfgang (2021). Self-supervised and Supervised Joint Training for Resource-rich Machine Translation. arXiv preprint arXiv:2106.04060.
+
+European Observatory for Multilingualism (2020) Minority languages spoken or signed and inclusive spaces. https://observatoireplurilinguisme.eu/en-us/pole-of-research/call-for-papers-2 /177778537-appels-%C3%A0-communication-ou-projet-2020/13369-minority-languages-spoken-or-signed-and-inclusive-spaces (retrieved 12/12/2021)
+
+Fan, Angela; Bhosale, Shruti; Schwenk, Holger; Ma, Zhiyi; El-Kishky, Ahmed; Goyal, Siddharth; Baines. Mandeep; Celebi, Onur; Wenzek, Guillaume; Chaudhary, Vishrav; Armand, Goyal, Naman; Birch, Tom;  Liptchinsky, Vitaliy; Edunov, Sergey; Grave, Edouard   Michael;  Joulin, Auli. (2021). Beyond English-centric multilingual machine translation. Journal of Machine Learning Research, 22(107), 1-48.
+
+Fan, Angela ∗ , Shruti Bhosale, Holger Schwenk, Zhiyi Ma, Ahmed El-Kishky, Siddharth Goyal, Mandeep Baines, Onur Celebi, Guillaume Wenzek, Vishrav Chaudhary, Naman Goyal, Tom Birch, Vitaliy Liptchinsky, Sergey Edunov, Edouard Grave, Michael Auli, Armand Joulin. (2021). Beyond English-centric multilingual machine translation. Journal of Machine Learning Research, 22(107), 1-48.
+
+Firat, Orhan, Kyunghyun Cho; Bengio Yoshua (2016) Multi-Way, Multilingual Neural Machine Translation with a Shared Attention Mechanism. In Proceedings of the 5th Annual Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technology.
+
+Johnson, Melvin; Schuster, Mike; Le, Quoc V.; Krikun, Maxim; Wu, Yonghui; Chen, Zhifeng; Thorat, Nikhil; Viégas, Fernanda; Wattenberg, Martin; Corrado, Greg; Hughes, Macduff; Dean, Jeffrey (2017). Google’s multilingual neural machine translation system: Enabling zero-shot translation. Transactions of the Association for Computational Linguistics, 5, 339- 351.
+
+Lample, Guillaume; Ott, Myle; Conneau, Alexis, Denoyer, Ludovic; Ranzato, Marc’Aurelio (2018). Phrase-Based & Neural Unsupervised Machine Translation. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing (pp. 5039-5049).
+
+Nguyen, Toan Q.; Chiang, Daniel (2017). Transfer learning across low-resource, related languages for neural machine translation. In Proceedings of the Eighth International Joint Conference on Natural Language Processing (Volume 2: Short Papers) (pp. 296-301).
+
+Rico Sennrich, Barry Haddow and Alexandra Birch (2016): Neural Machine Translation of Rare Words with Subword Units Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics (ACL 2016). Berlin, Germany.
+
+Ruiter, Dana; España-Bonet, Cristina; van Genabith, Josef (2019). Self-supervised neural machine translation. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics (pp. 1828-1834)
+
+Ruiter, Dana; Klakow ,Dietrich; van Genabith, Josef; España-Bonet, Cristina (2021). Integrating Unsupervised Data Generation into Self-Supervised Neural Machine Translation for Low-Resource Languages. arXiv preprint arXiv:2107.08772.
+
+Sennrich, Rico, Haddow, Barry; Birch, Alexandra (2015). Improving neural machine translation models with monolingual data. In Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers) (pp. 86-96).
+
+Zhang, Biao, Williams, Philip, Titov, Ivan, and Sennrich, Rico (2020). Improving Massively Multilingual Neural Machine Translation and Zero-Shot Translation. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics (pp. 1628-1639).
+
+Zoph, Barret; Yuret, Deniz; May, Jonathan; Knight, Kevin (2016) Transfer learning for
+low-resource neural machine translation. Proceedings of the 2016 Conference on
+Empirical Methods in Natural Language Processing. Austin. Texas. pp. 1568-1575.
