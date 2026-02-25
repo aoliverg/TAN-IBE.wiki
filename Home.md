@@ -13,6 +13,7 @@ Referència: PID2021-124663OB-I00
 * María Cristina Valdés Rodríguez (Universidad de Oviedo)
 * Mercè Vàzquez García (Universitat Oberta de Catalunya)
 * Marta Coll-Florit (Universitat Oberta de Catalunya)
+* Sergi Álvarez-Vidal (Universitat Autònoma de Barcelona)
 
 **Work team members:**
 * Alejandro Pardos Calvo (Universidad de Zaragoza)
